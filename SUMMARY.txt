@@ -1,0 +1,4 @@
+Creator URL: https://cults3d.com/en/users/Zenith_Studios_/3d-models
+Products found: 80
+CSV: C:\mmf\scripts\zenith_cults_20260410_221006\zenith_cults_catalog.csv
+Images root: C:\mmf\scripts\zenith_cults_20260410_221006\images
